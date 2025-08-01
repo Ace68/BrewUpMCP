@@ -1,0 +1,2 @@
+# BrewUpMCP
+BrewUp MCP version
