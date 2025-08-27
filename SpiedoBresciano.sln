@@ -1,0 +1,145 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "90", "90", "{90000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "80", "80", "{80000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "50 Module", "50 Module", "{50000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "30 Shared", "30 Shared", "{30000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Macelleria", "Macelleria", "{51000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Trattoria", "Trattoria", "{52000000-0000-0000-0000-000000000000}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano", "src\SpiedoBresciano\SpiedoBresciano.csproj", "{91000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Tests", "src\SpiedoBresciano.Tests\SpiedoBresciano.Tests.csproj", "{92000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Infrastructure", "src\SpiedoBresciano.Infrastructure\SpiedoBresciano.Infrastructure.csproj", "{81000000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Shared", "src\SpiedoBresciano.Shared\SpiedoBresciano.Shared.csproj", "{31000000-0000-0000-0000-000000000000}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Macelleria.Facade", "src\Macelleria\SpiedoBresciano.Macelleria.Facade\SpiedoBresciano.Macelleria.Facade.csproj", "{51100000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Macelleria.Domain", "src\Macelleria\SpiedoBresciano.Macelleria.Domain\SpiedoBresciano.Macelleria.Domain.csproj", "{51200000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Macelleria.SharedKernel", "src\Macelleria\SpiedoBresciano.Macelleria.SharedKernel\SpiedoBresciano.Macelleria.SharedKernel.csproj", "{51300000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Macelleria.ReadModel", "src\Macelleria\SpiedoBresciano.Macelleria.ReadModel\SpiedoBresciano.Macelleria.ReadModel.csproj", "{51400000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Macelleria.Infrastructure", "src\Macelleria\SpiedoBresciano.Macelleria.Infrastructure\SpiedoBresciano.Macelleria.Infrastructure.csproj", "{51500000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Macelleria.Tests", "src\Macelleria\SpiedoBresciano.Macelleria.Tests\SpiedoBresciano.Macelleria.Tests.csproj", "{51600000-0000-0000-0000-000000000000}"
+EndProject
+
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Trattoria.Facade", "src\Trattoria\SpiedoBresciano.Trattoria.Facade\SpiedoBresciano.Trattoria.Facade.csproj", "{52100000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Trattoria.Domain", "src\Trattoria\SpiedoBresciano.Trattoria.Domain\SpiedoBresciano.Trattoria.Domain.csproj", "{52200000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Trattoria.SharedKernel", "src\Trattoria\SpiedoBresciano.Trattoria.SharedKernel\SpiedoBresciano.Trattoria.SharedKernel.csproj", "{52300000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Trattoria.ReadModel", "src\Trattoria\SpiedoBresciano.Trattoria.ReadModel\SpiedoBresciano.Trattoria.ReadModel.csproj", "{52400000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Trattoria.Infrastructure", "src\Trattoria\SpiedoBresciano.Trattoria.Infrastructure\SpiedoBresciano.Trattoria.Infrastructure.csproj", "{52500000-0000-0000-0000-000000000000}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiedoBresciano.Trattoria.Tests", "src\Trattoria\SpiedoBresciano.Trattoria.Tests\SpiedoBresciano.Trattoria.Tests.csproj", "{52600000-0000-0000-0000-000000000000}"
+EndProject
+
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91000000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91000000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91000000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91000000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92000000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92000000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92000000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92000000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81000000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81000000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81000000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81000000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31000000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31000000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31000000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31000000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51100000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51100000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51100000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51100000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51200000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51200000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51200000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51200000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51300000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51300000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51300000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51300000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51400000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51400000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51400000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51400000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51500000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51500000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51500000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51500000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51600000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51600000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51600000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51600000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52100000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52100000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52100000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52100000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52200000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52200000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52200000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52200000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52300000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52300000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52300000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52300000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52400000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52400000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52400000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52400000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52500000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52500000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52500000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52500000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52600000-0000-0000-0000-000000000000}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52600000-0000-0000-0000-000000000000}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52600000-0000-0000-0000-000000000000}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52600000-0000-0000-0000-000000000000}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{91000000-0000-0000-0000-000000000000} = {90000000-0000-0000-0000-000000000000}
+		{92000000-0000-0000-0000-000000000000} = {90000000-0000-0000-0000-000000000000}
+		{81000000-0000-0000-0000-000000000000} = {80000000-0000-0000-0000-000000000000}
+		{31000000-0000-0000-0000-000000000000} = {30000000-0000-0000-0000-000000000000}
+		{51000000-0000-0000-0000-000000000000} = {50000000-0000-0000-0000-000000000000}
+		{52000000-0000-0000-0000-000000000000} = {50000000-0000-0000-0000-000000000000}
+		{51100000-0000-0000-0000-000000000000} = {51000000-0000-0000-0000-000000000000}
+		{51200000-0000-0000-0000-000000000000} = {51000000-0000-0000-0000-000000000000}
+		{51300000-0000-0000-0000-000000000000} = {51000000-0000-0000-0000-000000000000}
+		{51400000-0000-0000-0000-000000000000} = {51000000-0000-0000-0000-000000000000}
+		{51500000-0000-0000-0000-000000000000} = {51000000-0000-0000-0000-000000000000}
+		{51600000-0000-0000-0000-000000000000} = {51000000-0000-0000-0000-000000000000}
+		{52100000-0000-0000-0000-000000000000} = {52000000-0000-0000-0000-000000000000}
+		{52200000-0000-0000-0000-000000000000} = {52000000-0000-0000-0000-000000000000}
+		{52300000-0000-0000-0000-000000000000} = {52000000-0000-0000-0000-000000000000}
+		{52400000-0000-0000-0000-000000000000} = {52000000-0000-0000-0000-000000000000}
+		{52500000-0000-0000-0000-000000000000} = {52000000-0000-0000-0000-000000000000}
+		{52600000-0000-0000-0000-000000000000} = {52000000-0000-0000-0000-000000000000}
+	EndGlobalSection
+EndGlobal
