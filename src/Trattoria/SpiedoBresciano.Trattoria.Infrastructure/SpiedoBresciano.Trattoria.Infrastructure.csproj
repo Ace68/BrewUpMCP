@@ -4,4 +4,11 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Muflone" Version="8.5.0" />
+    <PackageReference Include="MongoDB.Driver" Version="2.27.0" />
+    <ProjectReference Include="..\..\Trattoria\SpiedoBresciano.Trattoria.Domain\SpiedoBresciano.Trattoria.Domain.csproj" />
+    <ProjectReference Include="..\..\Trattoria\SpiedoBresciano.Trattoria.ReadModel\SpiedoBresciano.Trattoria.ReadModel.csproj" />
+    <ProjectReference Include="..\..\Trattoria\SpiedoBresciano.Trattoria.SharedKernel\SpiedoBresciano.Trattoria.SharedKernel.csproj" />
+  </ItemGroup>
 </Project>

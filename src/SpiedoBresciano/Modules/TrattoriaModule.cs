@@ -10,7 +10,7 @@ public class TrattoriaModule : IModule
 
     public IServiceCollection Register(WebApplicationBuilder builder)
     {
-        builder.Services.AddTrattoriaFacade();
+    builder.Services.AddTrattoriaFacade(builder.Configuration);
         return builder.Services;
     }
 
