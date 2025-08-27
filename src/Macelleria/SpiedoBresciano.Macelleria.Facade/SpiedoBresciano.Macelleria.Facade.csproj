@@ -7,4 +7,7 @@
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SpiedoBresciano.Macelleria.Domain\SpiedoBresciano.Macelleria.Domain.csproj" />
+  </ItemGroup>
 </Project>
