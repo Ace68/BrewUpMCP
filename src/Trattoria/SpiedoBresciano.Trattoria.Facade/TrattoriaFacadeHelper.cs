@@ -1,4 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
+using SpiedoBresciano.Trattoria.Facade.Services;
 
 namespace SpiedoBresciano.Trattoria.Facade;
 
@@ -6,7 +7,8 @@ public static class TrattoriaFacadeHelper
 {
     public static IServiceCollection AddTrattoriaFacade(this IServiceCollection services)
     {
-        // Register services related to the Trattoria facade here if/when needed
-        return services;
+    services.AddSingleton<ISpiedoRepository, InMemorySpiedoRepository>();
+    services.AddSingleton<ITrattoriaFacade, TrattoriaFacade>();
+    return services;
     }
 }
